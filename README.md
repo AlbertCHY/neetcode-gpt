@@ -1,4 +1,4 @@
-# My GPT — Built from Scratch
+# My GPT — Built from Scratch (most with neetcode solution)
 
 > Assembled from the NeetCode ML course on [NeetCode.io](https://neetcode.io)
 > Built by **chihhuy1** on December 7, 2026
